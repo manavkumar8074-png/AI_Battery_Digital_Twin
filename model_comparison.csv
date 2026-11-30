@@ -1,0 +1,5 @@
+Target,Model,Validation MAE
+soh_pct,Random Forest,0.654
+soh_pct,Gradient Boosting,0.671
+rul_cycles,Random Forest,64.541
+rul_cycles,Gradient Boosting,64.098
